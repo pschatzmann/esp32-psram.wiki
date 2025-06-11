@@ -1,4 +1,3 @@
-### Stream-Based Ring Buffer
 
 ```cpp
 #include "esp32-psram.h"
