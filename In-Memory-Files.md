@@ -1,5 +1,4 @@
-
-### File Operations
+You can access the the PSRAM or HIMEM like a file
 
 ```cpp
 #include "esp32-psram.h"
@@ -7,7 +6,7 @@
 void setup() {
   Serial.begin(115200);
   
-  // Initialize PSRAM file system
+  // Initialize PSRAM file system (or replace with HIMEM)
   if (!PSRAM.begin()) {
     Serial.println("PSRAM initialization failed!");
     return;
