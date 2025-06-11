@@ -1,1 +1,2 @@
 - [Usage Examples](https://github.com/pschatzmann/esp32-psram/wiki/Usage-Examples)
+- [Trouble Shooting](https://github.com/pschatzmann/esp32-psram/wiki/Troubleshooting)
