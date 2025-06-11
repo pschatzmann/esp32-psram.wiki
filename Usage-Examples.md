@@ -107,3 +107,16 @@ void setup() {
   }
 }
 ```
+### STL With Custom Allocator 
+```cpp
+#include "ESP32-PSRAM.h"
+#include <vector>
+#include <deque>
+
+// A vector of int in PRAM
+std::vector<int, PSRAMAllocator<int>> my_vector;
+// A deque of int in PRAM
+std::deque<int, PSRAMAllocator<int>> my_deque;
+...
+
+```cpp
