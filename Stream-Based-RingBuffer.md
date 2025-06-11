@@ -1,3 +1,4 @@
+You can write to a Stream held in PSRAM or HIMEM using RingBufferStreamPSRAM and RingBufferStreamHIMEM:
 
 ```cpp
 #include "esp32-psram.h"
