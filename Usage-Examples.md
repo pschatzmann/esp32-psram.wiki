@@ -117,6 +117,5 @@ void setup() {
 std::vector<int, PSRAMAllocator<int>> my_vector;
 // A deque of int in PRAM
 std::deque<int, PSRAMAllocator<int>> my_deque;
-...
 
-```cpp
+```
