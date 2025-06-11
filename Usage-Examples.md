@@ -1,4 +1,3 @@
-## Usage Examples
 
 ### Basic Vector Usage
 
