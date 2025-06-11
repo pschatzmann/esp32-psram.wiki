@@ -1,6 +1,7 @@
-- [Basic Vector Usage](https://github.com/pschatzmann/esp32-psram/wiki/Basic-Vector-Usage)
-- [In Memory Files](https://github.com/pschatzmann/esp32-psram/wiki/In-Memory-Files)
-- [Stream Based RingBuffer](https://github.com/pschatzmann/esp32-psram/wiki/Stream-Based-RingBuffer)
-- [Typed RingBuffer](https://github.com/pschatzmann/esp32-psram/wiki/Typed-RingBuffer)
-- [STL and AllocatorPSRAM](https://github.com/pschatzmann/esp32-psram/wiki/STL-with-AllocatorPSRAM)
+- Usage Examples
+  - [Basic Vector Usage](https://github.com/pschatzmann/esp32-psram/wiki/Basic-Vector-Usage)
+  - [In Memory Files](https://github.com/pschatzmann/esp32-psram/wiki/In-Memory-Files)
+  - [Stream Based RingBuffer](https://github.com/pschatzmann/esp32-psram/wiki/Stream-Based-RingBuffer)
+  - [Typed RingBuffer](https://github.com/pschatzmann/esp32-psram/wiki/Typed-RingBuffer)
+  - [STL and AllocatorPSRAM](https://github.com/pschatzmann/esp32-psram/wiki/STL-with-AllocatorPSRAM)
 - [Trouble Shooting](https://github.com/pschatzmann/esp32-psram/wiki/Troubleshooting)
