@@ -5,7 +5,7 @@
 void setup() {
   Serial.begin(115200);
   
-  // Create a vector in PSRAM
+  // Create a vector in PSRAM (or use VectorHIMEM for HIMEM)
   VectorPSRAM<int> psram_vector;
   
   // Add elements
