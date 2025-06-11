@@ -1,4 +1,4 @@
-Here are a couple of examples that show how you can allocate the STL containers in PSRAM
+Here are a couple of examples that show how you can allocate any STL container in PSRAM
 
 ```cpp
 #include "esp32-psram.h"
