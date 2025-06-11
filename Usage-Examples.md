@@ -2,7 +2,7 @@
 ### Basic Vector Usage
 
 ```cpp
-#include "ESP32-PSRAM.h"
+#include "esp32-psram.h"
 
 void setup() {
   Serial.begin(115200);
@@ -24,7 +24,7 @@ void setup() {
 ### File Operations
 
 ```cpp
-#include "ESP32-PSRAM.h"
+#include "esp32-psram.h"
 
 void setup() {
   Serial.begin(115200);
@@ -59,7 +59,7 @@ void setup() {
 ### Stream-Based Ring Buffer
 
 ```cpp
-#include "ESP32-PSRAM.h"
+#include "esp32-psram.h"
 
 void setup() {
   Serial.begin(115200);
@@ -80,7 +80,7 @@ void setup() {
 ### Typed Ring Buffer
 
 ```cpp
-#include "ESP32-PSRAM.h"
+#include "esp32-psram.h"
 
 // Define a custom data structure
 struct SensorData {
@@ -109,7 +109,7 @@ void setup() {
 ```
 ### STL With Custom Allocator 
 ```cpp
-#include "ESP32-PSRAM.h"
+#include "esp32-psram.h"
 #include <vector>
 #include <deque>
 
