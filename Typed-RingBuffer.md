@@ -1,3 +1,5 @@
+For typed data you can use TypedRingBufferPSRAM and TypedRingBufferHIMEM:
+
 
 ```cpp
 #include "esp32-psram.h"
