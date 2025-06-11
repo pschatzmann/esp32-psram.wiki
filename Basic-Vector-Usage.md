@@ -1,3 +1,4 @@
+You can use the VectorPSRAM or VectorHIMEM to stroe the data in the required memory area:
 
 ```cpp
 #include "esp32-psram.h"
