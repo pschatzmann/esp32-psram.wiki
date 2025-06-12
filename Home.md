@@ -1,4 +1,5 @@
 - Usage Examples
+  - [Memory Size Information](https://github.com/pschatzmann/esp32-psram/wiki/Memory-Size-information)
   - [Basic Vector Usage](https://github.com/pschatzmann/esp32-psram/wiki/Basic-Vector-Usage)
   - [In Memory Files](https://github.com/pschatzmann/esp32-psram/wiki/In-Memory-Files)
   - [Stream Based RingBuffer](https://github.com/pschatzmann/esp32-psram/wiki/Stream-Based-RingBuffer)
